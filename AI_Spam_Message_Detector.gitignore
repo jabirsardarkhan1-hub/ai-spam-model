@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+
+# Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# Local databases and private data
+*.db
+*.sqlite
+*.sqlite3
+user_data/
+private_data/
+
+# Generated model artifacts
+*.joblib
+*.pkl
+*.pickle
+
+# Generated outputs and logs
+batch_results/
+predictions/
+outputs/
+*.log
+logs/
+tmp/
+temp/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
